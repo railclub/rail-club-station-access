@@ -13,9 +13,9 @@ const km = (m) => (m >= 1000 ? `${(m / 1000).toFixed(1)} km` : `${Math.round(m)}
 // An example of a station chat, shown over the photos.
 const EXAMPLE = [
   ["Priya #a1b2", "a", "Is the 8:15 fast to Churchgate running late?"],
-  ["Ravi #c9d0", "b", "About 10 min, it just left Vile Parle"],
+  ["Ravi #c9d0", "b", "About 10 min, it just left Dadar"],
   [null, "me", "Thanks! Which platform for slow trains?"],
-  ["Anil #77f2", "c", "PF 2, near the lift at the north end"],
+  ["Anil #77f2", "c", "The board by the ticket counter shows the platform"],
 ];
 
 // "Find my station's chat": the phone's location, used here in the browser only, picks the nearest station
@@ -81,8 +81,8 @@ export default function Hero({ stations }) {
                 style={{ objectPosition: p.pos }} fetchPriority={n === 0 ? "high" : "low"} decoding="async" />
             ))}
           </div>
-          <div className="hb-phone" role="img" aria-label="An example station chat at Santa Cruz">
-            <p className="hb-phone-head"><i className="hb-dot" aria-hidden="true" /><b>Santa Cruz</b><span>Example</span></p>
+          <div className="hb-phone" role="img" aria-label="An example station chat at Mumbai Central">
+            <p className="hb-phone-head"><i className="hb-dot" aria-hidden="true" /><b>Mumbai Central</b><span>Example</span></p>
             {EXAMPLE.map(([who, tone, text], n) => (
               <m.p key={n} className={`hb-bub ${tone}`} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.8 + 0.9 * n }}>
